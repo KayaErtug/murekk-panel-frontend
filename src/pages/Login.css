@@ -1,0 +1,22 @@
+/* FILE: murekk-panel-frontend/src/pages/Login.css */
+
+.glass-card {
+  background: radial-gradient(circle at top, #0f172a, #020617 70%);
+}
+
+/* Login görünümü App.css içinde login-root/login-card ile tamamlandı
+   Ek stil gerekiyorsa buradan ekleyebilirsin. */
+
+.login-logo-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 20% 0, #22c55e, #2563eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 22px;
+  color: #f9fafb;
+  margin-bottom: 10px;
+}

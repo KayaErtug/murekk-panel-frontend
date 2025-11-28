@@ -1,0 +1,21 @@
+/* FILE: src/components/MobileNavbar.css */
+
+.mobile-navbar {
+    display: none;
+  }
+  
+  @media (max-width: 768px) {
+    .mobile-navbar {
+      display: flex;
+      height: 55px;
+      background: #0f172a;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      align-items: center;
+      padding-left: 16px;
+    }
+  
+    .mobile-logo {
+      width: 34px;
+    }
+  }
+  
